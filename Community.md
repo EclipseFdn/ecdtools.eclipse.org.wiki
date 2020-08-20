@@ -38,8 +38,8 @@ Watch this space.
 
 We use mailing lists for all official communications. They are freely accessible but you need an Eclipse.org account to be able to subscribe to them.
 
-* [ECD Tools working group list](https://accounts.eclipse.org/mailing-list/iot-wg)
-* [ECD Tools Project Management Committee (PMC) list](https://accounts.eclipse.org/mailing-list/iot-pmc)
+* [ECD Tools working group list](https://accounts.eclipse.org/mailing-list/ecd-tools-wg)
+* [ECD Tools Project Management Committee (PMC) list](https://accounts.eclipse.org/mailing-list/ecd-pmc)
 
 Most ECD Tools projects also have their own mailing list. You will find them on [this page](https://accounts.eclipse.org/mailing-list/).
 
