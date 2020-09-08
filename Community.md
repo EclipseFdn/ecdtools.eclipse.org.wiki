@@ -18,8 +18,6 @@ We hold a call for working group members and community every month, the second T
 
 We use a publicly available document to manage the meeting's [agenda](https://docs.google.com/). You can add items to it anytime. One week before the scheduled time for the meeting, we run a survey among community members to determine the priority of the points found in the agenda.
 
-If you use Google Calendar, you can add the invite to your calendar by clicking this [link](https://calendar.google.com).
-
 ### Project Community Calls
 
 Several ECD Tools projects hold calls to keep in touch with their communities. Please consider attending if you leverage one of the projects below or are just curious about them.
