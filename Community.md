@@ -22,11 +22,12 @@ If you use Google Calendar, you can add the invite to your calendar by clicking 
 
 ### Project Community Calls
 
-Several ECD Tools projects hold calls to keep in touch with their user community. Please consider attending if you leverage one of the projects below or are just curious about them.
+Several ECD Tools projects hold calls to keep in touch with their communities. Please consider attending if you leverage one of the projects below or are just curious about them.
 
 You can find more details in the links below.
 
-* [Eclipse Che](https://github.com/eclipse/che/wiki/Che-Dev-Meetings): Eclipse Che® is a developer workspace server and cloud IDE.
+* [Eclipse Che](https://github.com/eclipse/che/wiki/Che-Dev-Meetings): These calls are meant for Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize efforts of the various contributors in order to make Che better.
+* [Eclipse Theia Dev Meetings](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings): Developers and everyone interested meet to discuss anything related to the development of Theia.
 
 ### Virtual ECD Tools Meetups and Events
 
