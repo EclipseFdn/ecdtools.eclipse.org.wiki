@@ -6,11 +6,13 @@ Membership in the working group brings many [benefits](https://www.eclipse.org/m
 
 You will find below a list of community calls and other resources you may join to stay informed about Eclipse Cloud Dev Tools and reach out to community members
 
-## Calls
+## Calendar
 
 All ECD Tools calls are managed through a single shared Google calendar.
 
 You can find a Web version of this shared calendar [here](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com&ctz=Europe%2FDublin). It is also available in [iCal format](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics), which is compatible with most desktop calendar clients.
+
+## Calls
 
 ### Monthly Community Calls
 
@@ -27,11 +29,11 @@ You can find more details in the links below.
 * [Eclipse Che](https://github.com/eclipse/che/wiki/Che-Dev-Meetings): These calls are meant for Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize efforts of the various contributors in order to make Che better.
 * [Eclipse Theia Dev Meetings](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings): Developers and everyone interested meet to discuss anything related to the development of Theia.
 
-### Virtual ECD Tools Meetups and Events
+## Virtual ECD Tools Meetups and Events
 
 Watch this space.
 
-## Other communication channels
+## Other Communication Channels
 
 ### Mailing lists
 
