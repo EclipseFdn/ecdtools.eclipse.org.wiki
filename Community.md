@@ -8,7 +8,7 @@ You will find below a list of community calls and other resources you may join t
 
 ## Calendar
 
-All ECD Tools calls are managed through a single shared Google calendar.
+All ECD Tools calls and events are managed through a single shared Google calendar.
 
 You can find a Web version of this shared calendar [here](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com&ctz=Europe%2FDublin). It is also available in [iCal format](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics), which is compatible with most desktop calendar clients.
 
